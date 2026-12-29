@@ -1,0 +1,18 @@
+﻿Variable names,Variable description
+Line_ID,"Unique response identifiers (one per line, used only in the dataset with all languages, allows to re-sort the data in the original order)"
+Quote_ID,"Unique response identifiers (one per line, allows to re-sort the data in the original order)"
+PS_ID,Unique participant identifiers (one per participant). Matches with 'Response ID' in the raw and uncleaned datasets
+Survey language,"Survey language that participants used (en = English, ee = Estonian, fr = French, de = German, it = Italian, lt = Lithuanian, es = Spanish)"
+Gender,Participant self-reported gender
+Age,Participant self-reported age in years
+Profession,Participant self-reported occupation (in the language of the survey)
+Native_language,"Participant self-reported native language (in the language of the survey, uncleaned)"
+Native_language_coded,"We coded participant native languages according to the international standardization codes for languages (ISO 639-1 two letter codes if available, otherwise ISO 639-3 three letter codes). The list can be accessed on https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes"
+Survey_language_fluency,"Participant self-reported survey language fluency level (1-8 scale). In the cleaned datasets, we kept only those who responded 7 or 8"
+Survey_language_fluency_other,Additional survey language proficiency notes (free response in the language of the survey)
+Country_origin,"Participant country of origin (in the language of the survey, uncleaned)"
+Country_origin_coded,We coded participant country of origin according to the international standardization codes for countries (ISO 3166-1 two letter codes). The list can be accessed on https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2
+Country_residence,"Participant country of residence (in the language of the survey, uncleaned)"
+Country_residence_coded,We coded participant country of residence according to the international standardization codes for countries (ISO 3166-1 two letter codes). The list can be accessed on https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2
+Association_number,"Position of each free association (1st, 2nd, or 3rd response, etc.)"
+62 stimulus word columns,"Each column contains free association responses to the corresponding stimulus word in the language of the survey. German includes an additional word (geld). A blank column, named (blank), has been added to each language to make the datasets of the different languages comparable (e.g., if combining in R)"

@@ -1,0 +1,13 @@
+Recommended Column Name,Description
+participant_id,Unique participant identifier (PS_ID in DATA_all_languages.csv / Response ID in DATA_Raw.csv).
+trial_id,One-indexed trial number within each participant across the 58 shared stimulus words in column order.
+stimulus,Stimulus word presented to the participant in their survey language (from Stimulus_word_translations.csv).
+stimulus_translation,Canonical English equivalent of the presented stimulus word.
+condition,"Semantic domain of the stimulus word from Jonauskaite et al. (2025) Section 2.5.1 ('filler', 'emotion', or 'colour')."
+response,Participant's raw unedited response string typed in the LimeSurvey text box (from DATA_Raw.csv).
+response_corrected,"Cleaned and normalized free associations from DATA_all_languages.csv, comma-separated in production order."
+age,Participant's self-reported age in years.
+gender,Participant's self-reported gender ('Female' or 'Male'; blank when unreported).
+first_language,"Participant's coded native language(s) (Native_language_coded, ISO language code(s))."
+country_of_birth,"Participant's coded country of origin (Country_origin_coded, ISO country code(s))."
+country_of_residence,"Participant's coded country of current residence (Country_residence_coded, ISO country code(s))."
