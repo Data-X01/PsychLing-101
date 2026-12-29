@@ -1,0 +1,9 @@
+Recommended Column Name,Description
+participant_id,Anonymized unique participant identifier carried over from original_data (participant_anon).
+trial_id,One-indexed trial number within each participant session in source-file order.
+stimulus,"Novel English noun-noun compound presented on the trial (modifier + head, e.g., 'doctor charity')."
+constituent_1,"First constituent (modifier noun) of the novel noun-noun compound (e.g., 'doctor')."
+constituent_2,"Second constituent (head noun) of the novel noun-noun compound (e.g., 'charity')."
+condition,"Modifier agentivity condition relative to the medium-agentivity head ('low' = low-agentivity modifier, 'high' = high-agentivity modifier)."
+response,"Participant's diathesis interpretation choice: 'active' (raw '1': '[head] that focuses on [modifier]'), 'passive' (raw '0': '[head] that is managed by [modifier]'), 'no sensible interpretation', or 'other: <typed text>' (Study 1 only)."
+rt,"Interpretation time in milliseconds from pressing 'continue' to selecting the preferred interpretation (Study 2 / exp2.csv only, from raw IT column)."
