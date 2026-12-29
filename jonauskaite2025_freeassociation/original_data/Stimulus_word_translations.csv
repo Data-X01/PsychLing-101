@@ -1,0 +1,65 @@
+﻿index,English,German,Spanish,Estonian,French,Italian,Lithuanian
+1,Basket,Korb,Cesta,Korv,Panier,Cesto,Krepšys
+2,Cheese,Käse,Queso,Juust,Fromage,Formaggio,Sūris
+3,Cloud,Wolke,Nube,Pilv,Nuage,Nuvola,Debesis
+4,Liquid,Flüssigkeit,Líquido,Vedelik,Liquide ,Liquido,Skystis
+5,Nail,Nagel,Uña,Küüs,Ongle,Unghia,Nagas
+6,Cat,Katze,Gato,Kass,Chat,Gatto,Katė
+7,Dog ,Hund,Perro,Koer, Chien ,Cane,Šuo
+8,Horse,Pferd,Caballo,Hobune,Cheval ,Cavallo,Arklys
+9,Domestic,Häuslich,Doméstico,Kodune,Domestique,Domestico,Naminis
+10,Hood,Kaputze,Capucha,Kapuuts,Capuche,Cappuccio,Kapišonas
+11,Routine,Routine,Rutina,Rutiin,Routine,Routine,Rutina
+12,Symbol,Symbol,Símbolo,Sümbol,Symbole,Simbolo,Simbolis
+13,Corridor,Korridor,Pasillo,Koridor,Couloir,Corridoio,Koridorius
+14,Peace,Frieden,Paz,Rahu,Paix,Pace,Taika
+15,Ladder,Leiter,Escalera,Redel,Echelle,Scala,Kopėčios
+16,Elephant,Elefant,Elefante,Elevant,Eléphant ,Elefante,Dramblys
+17,Dizzy,Schwindelig,Mareado,Uimane,Etourdi,Stordito,Apsvaigęs
+18,Poison,Gift,Veneno,Mürk,Poison,Veleno,Nuodai
+19,Hay,Heu,Heno,Hein,Foin,Fieno,Šienas
+20,Mathematics,Mathematik,Matemáticas,Matemaatika,Mathématiques,Matematica,Matematika
+21,Giraffe,Giraffe,Jirafa,Kaelkirjak,Girafe,Giraffa,Žirafa
+22,Squirrel,Eichhörnchen,Ardilla,Orav,Écureuil ,Scoiattolo,Voverė
+23,Echo,Echo,Eco,Kaja,Écho,Eco,Aidas
+24,Bean,Bohne,Alubia,Uba,Haricot,Fagiolo,Pupelė
+25,Mouse,Maus,Ratón,Hiir,Souris,Topo,Pelė
+26,Tiger,Tiger,Tigre,Tiiger,Tigre,Tigre,Tigras
+27,Interest,Interesse,Interesar,Huvi,Intérêt,Interesse,Susidomėjimas
+28,Amusement,Belustigung,Diversión,Lõbu,Amusement,Divertimento,Linksmumas
+29,Pride,Stolz,Orgullo,Uhkus,Fierté,Fierezza,Išdidumas
+30,Joy,Freude,Alegría,Rõõm,Joie,Gioia,Džiaugsmas
+31,Contentment,Zufriedenheit,Contento,Rahulolu,Contentement,Soddisfazione,Pasitenkinimas
+32,Admiration,Bewunderung,Admiración,Imetlus,Admiration,Ammirazione,Žavėjimasis
+33,Love,Liebe,Amor,Armastus,Amour,Amore,Meilė
+34,Relief,Erleichterung,Alivio,Kergendus,Soulagement,Sollievo,Nusiraminimas
+35,Compassion,Mitgefühl,Compasión,Kaastunne,Compassion,Compassione,Užuojauta
+36,Pleasure,Vergnügung,Placer,Nauding,Plaisir,Piacere,Malonumas
+37,Sadness,Trauer,Tristeza,Kurbus,Tristesse,Tristezza,Liūdesys
+38,Guilt,Schuld,Culpa,Süü,Culpabilité,Colpevolezza,Kaltė
+39,Regret,Bereuen,Arrepetimiento,Kahetsus,Regret,Rimpianto,Apgailestavimas
+40,Shame,Scham,Vergüenza,Häbi,Honte,Vergogna,Gėda
+41,Disappointment,Enttäuschung,Decepción,Pettumus,Déception,Delusione,Nusivylimas
+42,Fear,Angst,Miedo,Hirm,Peur,Paura,Baimė
+43,Disgust,Ekel,Asco,Vastikus,Dégoût ,Disgusto,Pasibjaurėjimas
+44,Contempt,Verachtung,Desprecio,Põlgus,Mépris,Disprezzo,Panieka
+45,Hate,Hass,Odio,Vihkamine,Haine,Odio,Neapykanta
+46,Anger,Wut ,Ira,Viha,Colère,Rabbia,Pyktis
+47,Yellow,Gelb ,Amarillo,Kollane,Jaune,Giallo,Geltona
+48,Orange,Orange,Naranja,Oranž,Orange,Arancione,Oranžinė
+49,Black,Schwarz,Negro,Must,Noir,Nero,Juoda
+50,Red,Rot,Rojo,Punane,Rouge,Rosso,Raudona
+51,Grey,Grau,Gris,Hall,Gris,Grigio,Pilka
+52,Blue,Blau,Azul,Sinine,Bleu,Blu,Mėlyna
+53,Brown,Braun,Marrón,Pruun,Brun,Marrone,Ruda
+54,White,Weiß,Blanco,Valge,Blanc ,Bianco,Balta
+55,Green,Grün,Verde,Roheline,Vert,Verde,Žalia
+56,Pink,Rosa,Rosado,Roosa,Rose,Rosa,Rožinė
+57,Purple,Lila,Violeta,Lilla,Violet,Viola,Violetinė
+58,Turquoise,Türkis,Turquesa,Türkiissinine,Turquoise,Turchese,Turkio spalva
+59,Beige,Beige,Beige,Beež,Beige,Beige,Smėlinė
+60,Lilac,(blank),Lila,(blank),Lilas,Lilla,Alyvinė
+61,Violet,Violett,(blank),Violetne,(blank),(blank),(blank)
+62,(Blank: purpura),Purpur,Púrpura,Purpur,Pourpre,Porpora,Purpurinė
+63,Maroon ,Ocker,Rosa,Vesihall,Marron ,Azzuro,Žydra
+64,,Geld,,,,,
